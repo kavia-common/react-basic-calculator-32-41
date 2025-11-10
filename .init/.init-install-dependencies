@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/tmp/kavia/workspace/code-generation/react-basic-calculator-32-41/calculator_frontend"
+}
